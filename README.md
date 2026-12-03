@@ -65,7 +65,7 @@ A Streamlit app with pages for an overview, the process map, activity analysis, 
 **Prerequisites:** Python 3.10+, and [Graphviz](https://graphviz.org/download/) installed on your system (PM4Py needs it to draw the process map).
 
 ```bash
-git clone https://github.com/sahilbisht-dev/CareFlow.git
+git clone https://github.com/sahilbishttt/CareFlow.git
 cd CareFlow
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -101,7 +101,7 @@ Python, pandas, PM4Py, Streamlit, Google BigQuery, dbt, SQL.
 
 ## About me
 I'm Sahil Bisht, and I built this as a data analytics portfolio project.
-GitHub: [sahilbisht-dev](https://github.com/sahilbisht-dev)
+GitHub: [sahilbishttt](https://github.com/sahilbishttt)
 
 ## Ideas for next steps
 - Add dbt tests for activity ordering (e.g. Discharge is always last).
