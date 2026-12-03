@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_event_logs
+    description: "Cleaned and standardised hospital event log: one row per patient event."
+    columns:
+      - name: case_id
+        description: "Patient identifier, used as the process-mining case ID."
+        tests:
+          - not_null
+      - name: event_id
+        description: "Unique event identifier."
+        tests:
+          - not_null
+          - unique
+      - name: activity
+        description: "Hospital activity performed (e.g. Registration, Triage)."
+        tests:
+          - not_null
+      - name: event_timestamp
+        description: "When the activity took place."
+        tests:
+          - not_null

@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: int_patient_activity_sequence
+    description: >
+      Each event paired with the previous event in the same patient journey,
+      plus the minutes elapsed between them.
+    columns:
+      - name: event_id
+        description: "Unique event identifier."
+        tests:
+          - not_null
+          - unique
+      - name: previous_activity
+        description: "Previous activity for the patient; NULL for the first event."
+      - name: minutes_since_previous_activity
+        description: "Minutes since the previous event; NULL for the first event."

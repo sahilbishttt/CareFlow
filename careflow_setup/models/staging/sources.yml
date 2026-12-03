@@ -1,0 +1,12 @@
+version: 2
+
+# Raw table created by src/upload_to_bigquery.py.
+# The GCP project is read from the GCP_PROJECT_ID environment variable so no
+# project identifiers are hard-coded in the repo.
+sources:
+  - name: careflow_raw
+    database: "{{ env_var('GCP_PROJECT_ID') }}"
+    schema: careflow_dataset
+    tables:
+      - name: hospital_event_logs_full
+        description: "Raw synthetic hospital event log, one row per patient event."

@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: fct_activity_summary
+    description: "Summary of hospital activities: event volumes, patient counts and date range."
+    columns:
+      - name: activity
+        description: "Hospital activity name."
+        tests:
+          - not_null
+          - unique
+      - name: total_events
+        description: "Total number of events for the activity."
+        tests:
+          - not_null
+      - name: unique_patients
+        description: "Number of distinct patients who had the activity."
+        tests:
+          - not_null
+      - name: first_occurrence
+        description: "First recorded occurrence of the activity."
+        tests:
+          - not_null
+      - name: last_occurrence
+        description: "Last recorded occurrence of the activity."
+        tests:
+          - not_null

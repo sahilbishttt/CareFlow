@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets / credentials - never commit these
+.env
+*.env
+profiles.yml
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# dbt
+careflow_setup/target/
+careflow_setup/dbt_packages/
+careflow_setup/logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

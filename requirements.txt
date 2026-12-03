@@ -1,0 +1,6 @@
+pandas
+numpy
+google-cloud-bigquery
+dbt-bigquery
+pm4py
+streamlit

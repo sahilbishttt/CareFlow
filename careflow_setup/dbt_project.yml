@@ -1,0 +1,33 @@
+# CareFlow dbt project
+# Transforms the raw hospital event log (loaded into BigQuery by
+# src/upload_to_bigquery.py) into analysis-ready models.
+name: 'careflow_setup'
+version: '1.0.0'
+
+# Connection details live in ~/.dbt/profiles.yml (never in this repo).
+# See careflow_setup/README.md for a template.
+profile: 'careflow_setup'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Materialization strategy per layer:
+#   staging       -> views (cheap, always reflect the latest raw data)
+#   intermediate  -> views (reusable logic, e.g. activity sequencing)
+#   marts         -> tables (final, query-ready outputs)
+models:
+  careflow_setup:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
