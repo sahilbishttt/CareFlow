@@ -6,6 +6,8 @@ I built CareFlow to practise an end-to-end analytics workflow on a realistic pro
 
 ## Key findings (committed dataset)
 
+
+
 | Metric | Value |
 |---|---|
 | Events analysed | 1,209 |
@@ -14,6 +16,14 @@ I built CareFlow to practise an end-to-end analytics workflow on a realistic pro
 | Patients with repeated triage | 27 (13.5% of patients) |
 
 Repeated triage is a useful rework signal: those patients went back through a step they had already completed. The data shows *that* it happened, not *why*.
+
+## Dashboard preview
+
+![Overview](docs/overview.png)
+
+![Discovered process map](docs/process-map.png)
+
+![Triage rework](docs/triage-rework.png)
 
 ## How it fits together
 
